@@ -1,10 +1,7 @@
 <h1 align="center">Hi 👋, I'm Mariam Badr</h1>
 
 <p align="center">
-  <img 
-    src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=26&pause=1000&color=02569B&center=true&vCenter=true&width=750&lines=Flutter+Mobile+App+Developer;Flutter+Mobile+App+Engineer;Cross+Platform+Applications"
-    alt="Flutter Mobile App Developer Animation"
-  />
+
 </p>
 
 <p align="center">
@@ -30,7 +27,6 @@
 ## 👩‍💻 About Me
 
 <p align="left">
-💙 Flutter Mobile App Developer focused on building clean, scalable, and high Quality applications.<br/>
 🏗️ Experienced with Clean Architecture and multiple State Management solutions.<br/>
 🔭 Currently working on a <a href="https://github.com/m9m6/safar_maei.git"><b>Ride Booking App</b></a>.<br/>
 📫 Reach me at <b>mariamalaabdr@gmail.com</b><br/>
